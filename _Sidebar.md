@@ -1,1 +1,2 @@
-- sidebar
+- sidebar1
+- sidebar2
