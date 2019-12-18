@@ -1,1 +1,1 @@
-#Its a new page in wiki
+**#Its a new page in wiki**
